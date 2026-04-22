@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "ep-empapp"
+  },
+  "targets": {
+    "ep-empapp": {
+      "hosting": {
+        "hiringhub": [
+          "ep-empapp-hiringhub"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

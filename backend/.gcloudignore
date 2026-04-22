@@ -1,0 +1,12 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.err.log
+local_applicants.json
+cookies.txt
+package-lock.json
